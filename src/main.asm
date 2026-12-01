@@ -42,7 +42,10 @@ main:
     mov sp, 0x7C00
     ; stack setup
 
-    ;print Hello World!
+    ;print Hello World! and the welcome message
+    mov si, welcomemessage
+    call puts
+
     mov si, helloworld
     call puts
 
@@ -54,6 +57,7 @@ main:
 
 
 helloworld: db "Hello World!", ENDL, 0
+welcomemessage: db "This is Gaja OS!", ENDL, 0
 
 times 510-($-$$) db 0
 dw 0AA55h
