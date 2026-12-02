@@ -23,9 +23,6 @@ puts:
 
     jmp .loop
 
-
-
-
 .done:
     pop ax
     pop si
@@ -54,7 +51,6 @@ main:
 
 .halt:
     jmp .halt
-
 
 helloworld: db "Hello World!", ENDL, 0
 welcomemessage: db "This is Gaja OS!", ENDL, 0
